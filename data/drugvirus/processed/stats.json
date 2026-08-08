@@ -1,0 +1,10 @@
+{
+  "source": "DrugVirus benchmark dataset",
+  "dataset_name": "DrugVirus",
+  "entity1_label": "virus",
+  "entity1_file": "viruses.xlsx",
+  "entity2_file": "drugs.xlsx",
+  "num_drugs": 175,
+  "num_microbes": 95,
+  "num_associations": 933
+}

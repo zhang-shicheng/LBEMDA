@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+
+# Generated experiment artifacts
+results/*
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Build and operating-system artifacts
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+desktop.ini

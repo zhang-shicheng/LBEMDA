@@ -1,0 +1,10 @@
+{
+  "source": "aBiofilm benchmark dataset",
+  "dataset_name": "aBiofilm",
+  "entity1_label": "microbe",
+  "entity1_file": "microbes.xlsx",
+  "entity2_file": "drugs.xlsx",
+  "num_drugs": 1720,
+  "num_microbes": 140,
+  "num_associations": 2884
+}

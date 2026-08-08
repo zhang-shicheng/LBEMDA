@@ -1,0 +1,6 @@
+{
+  "source": "MDAD benchmark dataset",
+  "num_drugs": 1373,
+  "num_microbes": 173,
+  "num_associations": 2470
+}

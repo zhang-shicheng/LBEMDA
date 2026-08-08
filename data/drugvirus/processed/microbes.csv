@@ -1,0 +1,96 @@
+microbe_id,microbe_name
+M0001,SARS-COV-2
+M0002,Adenovirus
+M0003,Andes virus
+M0004,BK virus
+M0005,Bunyamwera virus
+M0006,Chikungunya virus
+M0007,Crimean-Congo hemorrhagic fever virus
+M0008,Cytomegalovirus
+M0009,Dengue virus
+M0010,Dengue Virus Type 2
+M0011,Ebola virus
+M0012,Echovirus 1
+M0013,Enterovirus A
+M0014,Enterovirus B
+M0015,Enterovirus C
+M0016,Enterovirus D
+M0017,Enterovirus J
+M0018,Epstein-Barr virus
+M0019,Hantavirus
+M0020,Hendra virus
+M0021,Hepatitis A virus
+M0022,Hepatitis B virus
+M0023,Hepatitis B virus D
+M0024,Hepatitis B virus F
+M0025,Hepatitis C virus
+M0026,Hepatitis D virus
+M0027,Hepatitis E virus
+M0028,Herpes simplex virus 1
+M0029,Herpes simplex virus 2
+M0030,Human Astrovirus
+M0031,Human coronavirus OC43
+M0032,Human coronavirus strain 229E
+M0033,Human coronavirus strain NL63
+M0034,Human Herpesvirus 1
+M0035,Human Herpesvirus 3
+M0036,Human Herpesvirus 4
+M0037,Human Herpesvirus 5
+M0038,Human herpesvirus 6
+M0039,Human herpesvirus 7
+M0040,Human immunodeficiency virus
+M0041,Human immunodeficiency virus 1
+M0042,Human Immunodeficiency Virus 2
+M0043,Human metapneumovirus
+M0044,Human papillomavirus
+M0045,Human parainfluenza virus 1
+M0046,Human parainfluenza virus 2
+M0047,Human Parainfluenza Virus 3
+M0048,Human parainfluenza virus type 2
+M0049,Human respiratory syncytial virus B
+M0050,Human rhinovirus A
+M0051,Human rhinovirus B
+M0052,Human T-Lymphotropic Virus 1
+M0053,Influenza A virus
+M0054,Influenza B virus
+M0055,Influenza C virus
+M0056,Japanese encephalitis virus
+M0057,John Cunningham virus
+M0058,Junin virus
+M0059,Kaposi's sarcoma-associated herpesvirus
+M0060,Kunjin virus
+M0061,Lassa virus
+M0062,Mammarenavirus lymphocytic choriomeningitis virus
+M0063,Marburg virus
+M0064,Measles virus
+M0065,Middle East respiratory syndrome coronavirus
+M0066,Middle east respiratory tract syndrome coronavirus
+M0067,Middle East resporitary syndrome coronavirus
+M0068,Middle eastern respiratory syndrome virus
+M0069,Molluscum contagiosum virus
+M0070,Nipah virus
+M0071,Norovirus
+M0072,Parechovirus A3
+M0073,Parvovirus B19
+M0074,Powassan virus
+M0075,Rabies virus
+M0076,Ravn virus
+M0077,Respiratory syncytial virus
+M0078,Rhinovirus A
+M0079,Rhinovirus B
+M0080,Rift Valley fever virus
+M0081,Ross River virus
+M0082,Rubella virus
+M0083,Saffold virus
+M0084,Severe acute respiratory syndrome coronavirus
+M0085,Severe fever with thrombocytopenia syndrome virus
+M0086,Simian vacuolating virus 40
+M0087,Sin Nombre virus
+M0088,Sindbis virus
+M0089,Tick-borne encephalitis virus
+M0090,Vaccinia virus
+M0091,Varicella-zoster virus
+M0092,Vesicular stomatitis virus
+M0093,West Nile virus
+M0094,Yellow fever virus
+M0095,Zika virus
