@@ -1,4 +1,8 @@
-﻿import argparse
+
+if __name__ == "__main__":
+    raise SystemExit("Historical entry point disabled for the corrected evaluation. From the repository root use: python -B run_strict.py --dataset mdad --mode prepare. See README.md for all datasets and modes.")
+
+import argparse
 import json
 import re
 import sys

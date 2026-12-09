@@ -9,3 +9,6 @@
 *.xlsx binary
 *.npz binary
 data/**/raw/*.txt -diff
+
+# Preserve verified archive bytes, including original source hashes.
+strict_revision/** -text

@@ -1,0 +1,174 @@
+microbe_id,microbe_name
+M0001,Achromobacter sp.
+M0002,Achromobacter xylosoxidans
+M0003,Acinetobacter baumannii
+M0004,Acinetobacter nosocomialis
+M0005,Acinetobacter oleiovorans
+M0006,Acinetobacter sp.
+M0007,Actinobacillus actinomycetemcomitans
+M0008,Actinomyces oris
+M0009,Actinoplanes missouriensis
+M0010,Aeromonas hydrophila
+M0011,Aeromonas sobria
+M0012,Aggregatibacter actinomycetemcomitans
+M0013,Amycolatopsis orientalis
+M0014,Aquifex aeolicus
+M0015,Arthrobacter sp.
+M0016,Aspergillus fumigatus
+M0017,Aspergillus niger
+M0018,Bacillus amyloliquefaciens
+M0019,Bacillus anthracis
+M0020,Bacillus cereus
+M0021,Bacillus licheniformis
+M0022,Bacillus subtilis
+M0023,Bacteroides
+M0024,Bacteroides eggerthii
+M0025,Bacteroides fragilis
+M0026,Bacteroides uniformis
+M0027,Bacteroides vulgatus
+M0028,Baker's yeast
+M0029,Burkholderia cenocepacia
+M0030,Burkholderia cepacia
+M0031,Burkholderia multivorans
+M0032,Burkholderia pseudomallei
+M0033,Burkholderia thailandensis
+M0034,Campylobacter jejuni
+M0035,Candida albicans
+M0036,Candida dubliniensis
+M0037,Candida glabrata
+M0038,Candida guiliermondi
+M0039,Candida krusei
+M0040,Candida parapsilosis
+M0041,Candida spp.
+M0042,Candida tropicalis
+M0043,Chromobacterium violaceum
+M0044,Citrobacter freundii
+M0045,Clostridium bacilli
+M0046,Clostridium leptum
+M0047,Clostridium pasteurianum
+M0048,Clostridium perfringens
+M0049,Coagulase- negative staphylococci
+M0050,Corynebacterium ammoniagenes
+M0051,Cronobacter sakazakii
+M0052,Cryptococcus neoformans
+M0053,Dengue Virus Type 2
+M0054,Desulfovibrio africanus
+M0055,Dihydropteroate synthase type-1
+M0056,Edwardsiella tarda
+M0057,Eggerthella lenta
+M0058,Eikenella corrodens
+M0059,Enteric bacteria and other eubacteria
+M0060,Enterobacter aerogenes
+M0061,Enterobacter cancerogenus
+M0062,Enterobacter cloacae
+M0063,Enterobacter ludwigi
+M0064,Enterobacteria phage T4
+M0065,Enterococcus faecalis
+M0066,Enterococcus faecium
+M0067,Enterococcus gallinarum
+M0068,Escherichia coli
+M0069,Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)
+M0070,Eubacterium ramulus
+M0071,Firmicutes
+M0072,Francisella novicida
+M0073,Fusarium solani
+M0074,Gardnerella vaginalis
+M0075,Geobacillus kaustophilus
+M0076,Haemophilus influenzae
+M0077,Hafnia alvei
+M0078,Hafnia paralvei
+M0079,Halomonas pacifica
+M0080,Helicobacter pylori
+M0081,Hepatitis B virus D
+M0082,Hepatitis B virus F
+M0083,Hepatitis C virus
+M0084,Human herpesvirus 1
+M0085,Human herpesvirus 3
+M0086,Human herpesvirus 4
+M0087,Human herpesvirus 5
+M0088,Human immunodeficiency virus
+M0089,Human immunodeficiency virus 1
+M0090,Human parainfluenza virus type 2
+M0091,Human respiratory syncytial virus B
+M0092,Influenza A virus
+M0093,Influenza B virus
+M0094,Klebsiella planticola
+M0095,Klebsiella pneumoniae
+M0096,Klebsiella variicola
+M0097,Kocuria rhizophila
+M0098,Lactobacillus fermenti
+M0099,Listeria ivanovii
+M0100,Listeria monocytogenes
+M0101,Listeria monocytogenes serotype 4a
+M0102,Lysinibacillus sphaericus
+M0103,Marinobacter hydrocarbonoclasticus
+M0104,Micrococcus luteus
+M0105,Morganella morganii
+M0106,Mycobacterium avium
+M0107,Mycobacterium leprae
+M0108,Mycobacterium smegmatis
+M0109,Mycobacterium tuberculosis
+M0110,Neisseria gonorrhoeae
+M0111,Obesumbacterium proteus
+M0112,Pantoea agglomerans
+M0113,Pichia anomala
+M0114,Plasmodium falciparum
+M0115,Porphyromonas gingivalis
+M0116,Propionibacterium acnes
+M0117,Proteus mirabilis
+M0118,Proteus vulgaris
+M0119,Providencia stuartii
+M0120,Pseudoalteromonas sp.
+M0121,Pseudomonas aeruginosa
+M0122,Pseudomonas chlororaphis
+M0123,Pseudomonas fluorescens
+M0124,Pseudomonas japonica
+M0125,Pseudomonas libaniensis
+M0126,Pseudomonas putida
+M0127,Raoultella ornithinolytica
+M0128,Salmonella enterica
+M0129,Salmonella Typhi
+M0130,Schistosoma
+M0131,Serratia liquefaciens
+M0132,Serratia marcescens
+M0133,Shewanella oneidensis
+M0134,Shigella flexneri
+M0135,Sphingomonas sp. Ibu-2
+M0136,Staphylococcus aureus
+M0137,Staphylococcus capitis
+M0138,Staphylococcus caprae
+M0139,Staphylococcus chromogenes
+M0140,Staphylococcus cohnii
+M0141,Staphylococcus epidermidis
+M0142,Staphylococcus epidermis
+M0143,Staphylococcus equorum
+M0144,Staphylococcus haemolyticus
+M0145,Staphylococcus saprophyticus
+M0146,Stenotrophomonas maltophilia
+M0147,Streptococcus epidermidis
+M0148,Streptococcus gordonii
+M0149,Streptococcus mitis
+M0150,Streptococcus mutans
+M0151,Streptococcus oralis
+M0152,Streptococcus parasanguinis
+M0153,Streptococcus pneumoniae
+M0154,Streptococcus pneumoniae serotype 4
+M0155,Streptococcus pyogenes
+M0156,Streptococcus salivarius
+M0157,Streptococcus sanguinis
+M0158,Streptococcus sanguis
+M0159,Streptococcus sobrinus
+M0160,Streptomyces gordonii
+M0161,Streptomyces rubiginosus
+M0162,Streptomyces sp.
+M0163,Thermus thermophilus
+M0164,Trichophyton mentagrophytes
+M0165,Trueperella pyogenes
+M0166,Varicella-zoster virus
+M0167,Vibrio anguillarum
+M0168,Vibrio campbellii
+M0169,Vibrio cholerae
+M0170,Vibrio harveyi
+M0171,Vibrio parahaemolyticus
+M0172,Vibrio vulnificus
+M0173,Yersinia enterocolitica

@@ -1,137 +1,52 @@
 # LBEMDA
 
-Official reproducibility package for **LBEMDA: Local Bipartite Evidence
-Matching for Microbe-Drug Association Prediction**.
+Corrected fitting-only evaluation for **LBEMDA: Local Bipartite Evidence Matching for Microbe-Drug Association Prediction**.
 
-LBEMDA represents each candidate microbe-drug pair with entity encodings and
-pair-specific local evidence. It matches evidence from the microbe and drug
-neighborhoods, combines the local matching and prior prediction branches with
-a learned gate, and uses confusion-aware negative mining during training.
+## Revised evaluation entry point
 
-## Repository Layout
+Use `run_strict.py` from the repository root. It delegates to the self-contained implementation in `strict_revision/`. The historical `scripts/main.py`, `scripts/experiments.py` and related experiment entry points are disabled for command-line use because their fixed similarity files and original settings do not implement the revised protocol. Their source remains for history; their old results must not be presented as fitting-only results.
 
-```text
-LBEMDA/
-|-- data/                    Benchmark inputs and processed tables
-|-- scripts/                 Training and experiment entry points
-|-- src/
-|   |-- data/                Data loading utilities
-|   |-- eval/                Evaluation metrics
-|   `-- train/               LBEMDA model and training implementation
-|-- requirements.txt
-`-- README.md
-```
+The principal three-dataset configuration uses fitting-GIP similarities and ranked RWR descriptors. Neighborhood sizes are **24 for MDAD, 8 for DrugVirus and 24 for aBiofilm**. Structural fusion, sequence representations and baseline reconstructions are separate analyses, outside this entry point's scope.
 
-Generated outputs are written under `results/`, which is excluded from Git by
-default.
+## Environment
 
-## Requirements
-
-- Python 3.9 or later
-- PyTorch 2.0 or later
-- CUDA-capable GPU recommended for the full experiments
-
-Create an isolated environment and install the dependencies:
+Tested: Python 3.8, NumPy 1.24.3, scikit-learn 1.3.2, PyTorch 2.4.1+cu118, Windows and an NVIDIA RTX4060 Laptop GPU. Install the PyTorch build appropriate to your hardware; `requirements-strict.txt` records Python-package versions without selecting a CUDA wheel index. Other versions/hardware may differ numerically.
 
 ```bash
-python -m venv .venv
+python -m pip install -r requirements-strict.txt
 ```
 
-On Windows:
+## Reproduction commands
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-On Linux or macOS:
+Start with one fold, then omit `--folds 1` to run all ten:
 
 ```bash
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -B run_strict.py --dataset mdad --mode prepare --folds 1
+python -B run_strict.py --dataset mdad --mode check --folds 1
+python -B run_strict.py --dataset mdad --mode gip --folds 1
+python -B run_strict.py --dataset mdad --mode train --folds 1
+python -B run_strict.py --dataset mdad --mode replay --folds 1
 ```
 
-For a CUDA-specific PyTorch build, install PyTorch using the command provided
-for your platform at <https://pytorch.org/get-started/locally/>, then install
-the remaining requirements.
+Replace `mdad` with `drugvirus` or `abiofilm` for the other datasets. Default device is CUDA; `--device cpu` follows the model-device path but has not been validated as an identical numerical reproduction. Outputs default to `strict_revision/artifacts/`; choose a new parent with `--output NEW_DIRECTORY`. Existing input/training outputs are not overwritten.
 
-## Reproduce The Paper Experiments
+All thirty reference fitting/validation/test pair sets and labels are included under `strict_revision/reference_splits/`. Preparation regenerates them from the indexed source CSVs and checks equality. Outer seed is 42; internal fitting/validation and sampling seed is 42+fold. GIP kernels and bandwidths, ranked RWR, retrieval neighborhoods, hardness and weights are derived from fitting positives. Checks verify pair-set disjointness, held-out-positive exclusion from the graph, numerical reconstruction and hashes.
 
-Run all formal experiments from the repository root:
+**Sampling boundary:** the full known-positive catalogue excludes positives from the closed-benchmark unlabeled negative universe. Validation/test pair IDs are also excluded from fitting negative sampling. Association-dependent numerical features use fitting positives only; the whole negative-candidate universe must not be described as using only training labels.
+
+## Branch and initialization controls
 
 ```bash
-python scripts/experiments.py
+python -B run_strict.py --dataset mdad --mode train --variant prior --seed-offset 0
+python -B run_strict.py --dataset mdad --mode train --variant fixed --seed-offset 0
+python -B run_strict.py --dataset mdad --mode train --variant gated --seed-offset 1000
+python -B run_strict.py --dataset mdad --mode train --variant fixed --seed-offset 1000
 ```
 
-This command runs the final MDAD experiment, ablations, low-degree evaluation,
-and the DrugVirus and aBiofilm generalization tests.
-The formal configuration uses 10 folds, seed 42, `topk=48`,
-`neighbor_blend=0.8`, `match_aux_weight=0.18`, and
-`confusion_mining_weight=0.9`. The orchestration scripts use CUDA by default.
+The default gated offset-0 training is the complete reference. Repeat the last pair at offset 2000. Effective training seed is 42+fold+offset; prepared inputs and candidates stay fixed across seed families. Prior-only removes local matching and inapplicable cross-branch terms. Fixed fusion uses 0.5 times availability and disables the gate-teacher term. Effective configurations and validation-loss traces are saved per model. Checkpoints are selected by validation loss, without selecting seeds or settings from test performance.
 
-To retain the exact formal configuration while using CPU, set
-`LBEMDA_DEVICE=cpu` before running the orchestration script. CPU training is
-substantially slower.
+## Verification and limitations
 
-```powershell
-$env:LBEMDA_DEVICE = "cpu"
-python scripts/experiments.py
-```
+`strict_revision/verification.json` records thirty input preparations/checks, one-fold training/replay for each dataset and an independent-directory MDAD test on the same machine. This is not external-machine replication or fresh training of all thirty complete models. `source_provenance.json` records source hashes. Metrics use ROC AUC and trapezoidal PR AUC with grouped thresholds; average precision is not substituted.
 
-```bash
-LBEMDA_DEVICE=cpu python scripts/experiments.py
-```
-
-The same environment variable is respected by the sensitivity, ablation-curve,
-and generalization orchestration scripts. The exact formal configuration,
-including all auxiliary loss weights, is defined in
-`scripts/experiments.py`.
-
-### Parameter Sensitivity
-
-```bash
-python scripts/sensitivity.py
-```
-
-### Ablation Runs
-
-```bash
-python scripts/ablation.py
-```
-
-## Data
-
-The similarity features and known associations of microbes (or viruses) and
-drugs are stored in the `data/` directory. The datasets include MDAD, aBiofilm,
-and DrugVirus. Each dataset folder contains the original benchmark files in
-`raw/` and the normalized CSV tables used by the code in `processed/`.
-
-Unknown pairs are treated as unlabeled candidates and sampled as negatives for
-the balanced evaluation protocol; they are not claimed to be biologically
-verified negative associations.
-
-## Reproducibility Notes
-
-- Run commands from the repository root.
-- All packaged paths are relative to the repository; no original-machine path
-  is required.
-- Balanced cross-validation folds are generated deterministically from the
-  configured random seed.
-- Stochastic GPU operations and library-version differences may cause small
-  numerical variation.
-- Third-party baseline repositories and pretrained weights are not
-  redistributed here.
-
-## Citation
-
-If you use this code or the packaged benchmark preparation in academic work,
-please cite the LBEMDA paper. Dataset users should also cite the original MDAD,
-DrugVirus, and aBiofilm publications.
-
-## License
-
-No open-source license has been assigned yet. Until a license is added, the
-default copyright restrictions apply. Select and add a license before making
-the repository public if reuse permissions should be granted.
+The benchmarks use random-pair evaluation among known entity catalogues. They do not establish temporal, entity-disjoint, prospective or taxonomically standardized validation. Gate differences are small and initialization-dependent. Complete historical hyperparameter-search provenance is unavailable. See `strict_revision/README.txt` for details and the accompanying manuscript/supplement for separate analyses.

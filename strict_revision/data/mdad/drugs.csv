@@ -1,0 +1,1374 @@
+drug_id,drug_name
+D0001,"(1-(4-chlorophenoxy)-3-[(4, 6-dimethyl-2-pyrimidinyl) thio]-2- propanol)"
+D0002,"(10R,11R)-Hydnocarpin"
+D0003,"(10R,11R)-Hydnocarpin D"
+D0004,"(10S,11S)-Hydnocarpin D"
+D0005,(1E)-1-{[(1E)-prop-1-ene-1-sulfinyl]sulfanyl}prop-1-ene
+D0006,"(1R,2S,7R,3E,11E)-2,18-diacetoxycembra-3,8(19),11,15(17)-tetraen-7-ol"
+D0007,"(1R,2S,7R,3E,8E,11E)-2,18-diacetoxycembra-3,8,11,15(17)-tetraen-7-ol"
+D0008,"(1R,2S,7R,8R)-2,18-diacetoxyasperdiol"
+D0009,"(1R,3S,7R,8S,11S,12R)-3-hydroxy-1,4,8-trimethyl-12-(propan-2-yl)tricyclo[9.3.0.0]tetradec-4-en-6-one"
+D0010,"(1R,4R,8S,11S,12R)-4-hydroxy-1,4,8-trimethyl-12-(propan-2-yl)tricyclo[9.3.0.0]tetradec-3(7)-en-6-one"
+D0011,(1Z)-(2-phenylethylidene)-lambda4-sulfanyliumolate
+D0012,(1Z)-(prop-2-en-1-ylidene)-lambda4-sulfanyliumolate
+D0013,(1Z)-ethylidene-lambda4-sulfanyliumolate
+D0014,"(2-(4-chlorophenyl)- 4-{[(6-methyl-2-pyridinyl)amino]methylene}-1,3-oxazol- 5(4H)-one)"
+D0015,(2-{[(2-phenylethyl)sulfanyl]sulfinyl}ethyl)benzene
+D0016,"(2E)-1-(1 ,3 -benzodioxol-5-yl)-3-(2-naphthyl)-2-propen-1-one"
+D0017,"(2E)-1-(1,3-benzodioxol-5-yl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one"
+D0018,"(2E)-1-(1,3-benzodioxol-5-yl)-3-[5-(2-nitro-phenyl)-furan-2-yl]-2-propen-1-one"
+D0019,"(2E)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-6-methoxy-quinolin-3-yl)-2-propen-1-one"
+D0020,"(2E)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one"
+D0021,"(2E)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one"
+D0022,"(2E)-1-(2 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one"
+D0023,"(2E)-1-(2 ,5 -dimethoxyphenyl)-3-[2,5-dimethyl-1-(3-trifluoromethyl-phenyl)-1H-pirrol-3-yl]-2-propen-1-one"
+D0024,"(2E)-1-(3 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one"
+D0025,"(2E)-1-(3 ,4 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one"
+D0026,"(2E)-1-(3 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one"
+D0027,(2E)-1-(3 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one
+D0028,(2E)-1-(4 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one
+D0029,(2E)-1-(5-clorotiophen-2-yl)-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one
+D0030,(2E)-1-[4 -(1H-imidazol-1-yl)phenyl]-3-(2-naphthyl)-2-propen-1-one
+D0031,(2E)-1-[4 -(1H-imidazol-1-yl)phenyl]-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one
+D0032,(2E)-1-[4-(3-nitropyridin-2-yl)piperazin-1-yl]-3-phenylprop-2-en-1-one
+D0033,(2E)-1-[4-(4-nitrophenyl)piperazin-1-yl]-3-phenylprop-2-en-1-one
+D0034,(2E)-3-(3-hydroxy-4-methoxyphenyl)-1-phenylprop-2-en-1-one
+D0035,(2E)-3-(4-Hydroxy-3-methoxyphenyl)-1-phenyl-2-propen-1-one
+D0036,"(2E)-5-[(1S,2R,4aR,8aR)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]-3-formylpent-2-enoic acid"
+D0037,"(2E)-N -(2 -hydroxy-5 -bromo-benzilidene)-3,4,5-trimethoxybenzohydrazide"
+D0038,"(2E)-N-(6-nitro-1,3-benzothiazol-2-yl)-3-phenylprop-2-enamide"
+D0039,(2E)-N-[3-(1H-imidazol-1-yl)propyl]-3-phenylprop-2-enamide
+D0040,(2E)-N-[3-(1H-indol-3-yl)propyl]-3-phenylprop-2-enamide
+D0041,(2-methyl-5-nitro-1H-imidazol-1-yl)methyl (2E)-3-phenylprop-2-enoate
+D0042,"(2R)-2-amino-3-(2,3-dihydro-1H-inden-2-yl)propanoic acid"
+D0043,(2R)-2-amino-3-(2-phenylethanesulfinyl)propanoic acid
+D0044,(2R)-2-amino-3-(benzenesulfinyl)propanoic acid
+D0045,(2R)-2-amino-3-(thiophene-2-sulfinyl)propanoic acid
+D0046,(2R)-2-amino-3-[(4-chlorophenyl)methanesulfinyl]propanoic acid
+D0047,(2R)-2-amino-3-[(4-methylphenyl)methanesulfinyl]propanoic acid
+D0048,(2R)-2-amino-3-phenylmethanesulfinylpropanoic acid
+D0049,(2R)-2-amino-4-phenylbutanoic acid
+D0050,(2R)-2-amino-5-(1-nitrocarbamimidamido)pentanoic acid
+D0051,(2R)-2-amino-6-acetamidohexanoic acid
+D0052,"(2R,3E)-2-Amino-4-phenyl-3-butenoic acid"
+D0053,"(2S)-2-amino-3-(1,3-thiazol-4-yl)propanoic acid"
+D0054,(2S)-2-amino-3-(4-tert-butylphenyl)propanoic acid
+D0055,(2S)-2-amino-3-(tert-butylsulfanyl)propanoic acid
+D0056,(2S)-2-amino-4-bromopent-4-enoic acid
+D0057,"(2S,3R,4S,5S,6R)-3-(2-(1H-Indol-3-yl)acetamido)-6-(acetoxymethyl)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0058,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(2-(4-(trifluoromethyl)phenyl)acetamido)tetrahydro-2H-pyran-2,4,5-triyltriacetate"
+D0059,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(2-(4-bromophenyl)acetamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0060,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(2-(4-chlorophenyl)acetamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0061,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(2-(4-fluorophenyl)acetamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0062,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(2-(4-methoxyphenyl)acetamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0063,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(3-oxohexanamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0064,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(3-oxooctanamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0065,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-butyramidotetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0066,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-decanamidotetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0067,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-dodecanamidotetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0068,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-octanamidotetrahydro-2H-pyran-2,4,5-triyl triacetate"
+D0069,(2Z)-N-hexyl-2-hydroxy-3-[4-(trifluoromethyl)phenyl]prop-2-enamide
+D0070,(3R)-4-(4-acetylphenyl)-3-aminobutan-2-one
+D0071,"(3R)-7-hydroxy-1,2,3,4-tetrahydroisoquinoline-3-carboxylic acid"
+D0072,"(5E)-5-decylidene-1,3-thiazolidine-2,4-dione"
+D0073,"(5E)-5-dodecylidene-1,3-thiazolidine-2,4-dione"
+D0074,"(5E)-5-hexylidene-1,3-thiazolidine-2,4-dione"
+D0075,"(5E)-5-octylidene-1,3-thiazolidine-2,4-dione"
+D0076,"(5E)-5-undecylidene-1,3-thiazolidine-2,4-dione"
+D0077,(5-nitrofuran-2-yl)methyl (2E)-3-phenylprop-2-enoate
+D0078,"(5S)-1,7-bis(4-hydroxyphenyl)-5-O-_-D- apiofuranosyl(1 _ 6)-_-D-glucopyranosyloxyheptan-3-one"
+D0079,"(5Z)-2-(1,1-dichloro-2-phenylethyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0080,"(5Z)-2-(1,1-dichloro-3,3-dimethylbutyl)-5-(phenylmethylidene)-1,3-oxazolidin-4-one"
+D0081,"(5Z)-2-(1,1-dichloro-3,3-dimethylbutyl)-5-[(3-methoxyphenyl)methylidene]-1,3-oxazolidin-4-one"
+D0082,"(5Z)-2-(1,1-dichloro-3,3-dimethylbutyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0083,"(5Z)-2-(1,1-dichloro-7-methyloctyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0084,"(5Z)-2-(1,1-dichlorobut-3-yn-1-yl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0085,"(5Z)-2-(1,1-dichloropropyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0086,"(5Z)-2-(2,2-dimethylpropyl)-5-{[3-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0087,"(5Z)-2-tert-butyl-5-{[3-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one"
+D0088,(5Z)-4-Bromo-5-(bromomethylene)-3-butyl-2(5H)-furanone
+D0089,"(E)-1-[6-[(3-acetyl-2,4,6-trihydroxy-5-methylphenyl)methyl]-5,7-dihydroxy-2,2-dimethyl-2H-1-benzopyran-8-yl]-3-phenyl-2-propen-1-one"
+D0090,(E)-3-Decen-2-one
+D0091,(E)-Chalcone
+D0092,(furan-2-yl)methyl (2E)-3-phenylprop-2-enoate
+D0093,"(R)-2,3-Diaminopropanoic acid"
+D0094,(R)-2-Amino-3-biphenyl-3-yl-propionic acid
+D0095,(R)-2-amino-3-cyclohexylpropanoic acid
+D0096,(R)-2-amino-3-cyclopentylpropanoic acid
+D0097,(RW)2-NH2
+D0098,(RW)3-NH2
+D0099,(RW)4D
+D0100,(RW)4-NH2
+D0101,(Z)-3-(bromomethylene) isobenzofuran-1(3H)-one
+D0102,(Z)-3-bromo-5-(bromomethylene) furan-2(5H)-one
+D0103,(Z)-4-bromo-5-(bromomethylene)-3-(1-bromobutyl)-2(5H)-furanone
+D0104,(Z)-4-bromo-5-(bromomethylene)-3-(1-bromoethyl)-2(5H)-furanone
+D0105,(Z)-4-bromo-5-(bromomethylene)-3-(1-bromohexyl)-2(5H)-furanone
+D0106,(Z)-4-bromo-5-(bromomethylene)-3-butyl-2(5H)-furanone
+D0107,(Z)-4-bromo-5-(bromomethylene)-3-ethyl-2(5H)-furanone
+D0108,(Z)-4-bromo-5-(bromomethylene)-3-hexyl-2(5H)-furanone
+D0109,(Z)-4-bromo-5-(bromomethylene)-3-methylfuran-2(5H)-one
+D0110,(Z)-5-(bromomethylene)-3-(hydroxymethyl]thiophen-2(5H)- one
+D0111,(Z)-5-(chloromethylene) furan-2(5H)-one
+D0112,"(Z)-5-decylidenethiazolidine-2,4-dione"
+D0113,"(Z)-5-octylidenethiazolidine-2,4-dione"
+D0114,[(ethanesulfinyl)sulfanyl]ethane
+D0115,"1-(2,4-dichlorophenyl)-2-(1H-imidazol-1-yl)ethyl (2E)-3-phenylprop-2-enoate"
+D0116,"1-(2-Chloroacetyl)-5-methylindoline-2,3-dione"
+D0117,"1-(2-Chloroacetyl)indoline-2,3-dione"
+D0118,"1-(3,5-dinitrophenyl)ethan-1-one"
+D0119,1-(4-amino-2-hydroxyphenyl)ethan-1-one
+D0120,1-(4-chlorophenyl)-3-m-tolyurea
+D0121,1-(4-chlorophenyl)-3-p-tolyurea
+D0122,1-(4-methoxyphenyl)-3-m-tolyurea
+D0123,1-(4-methoxyphenyl)-3-p-tolyurea
+D0124,1-(6-aminopyridin-3-yl)ethan-1-one
+D0125,1-(pyrazin-2-yl)ethan-1-one
+D0126,1-(pyridin-4-yl)ethan-1-one
+D0127,"1,1,6,6,7,7-hexahydroxy-5,5-diisopropyl-3,3-dimethyl-2,2-binaphthalene-8,8-dicarbaldehyde"
+D0128,"1,2,3,4-Tetrahydroisoquinoline-3-carboxylic acid"
+D0129,"1,3-bis[3-chloro-5-(1,3-dichloropropane-2-yloxy)-2(5H)-furanone-4-ylsulfonyl]propane"
+D0130,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-methylphenyl)-1-phenyl-1H-pyrazol-4-yl]-1H,2H,3H,4H,5H,6H-pyrimido[4,5-d][1,3]diazine-2,4-dione"
+D0131,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-nitrophenyl)-1-phenyl-1H-pyrazol-4-yl]-1H,2H,3H,4H,5H,6H-pyrimido[4,5-d][1,3]diazine-2,4-dione"
+D0132,"1,3-dim-tolyurea"
+D0133,"1-[2-(2,4-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2H)-yl]ethanone"
+D0134,"1-[2-(2-nitrophenyl)-5-phenyl-1,3,4-oxadiazol-3(2H)-yl]ethanone"
+D0135,"1-[2-(3,5-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2H)-yl]ethanone"
+D0136,"1-[2-(3-bromo-4-hydroxy-5-methoxyphenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2H)-yl]ethanone"
+D0137,"1-[2-(naphthalen-1-yl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2H)-yl]ethanone"
+D0138,1-{2-[(E)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one
+D0139,1-{2-[(E)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one
+D0140,1-{2-[(E)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one
+D0141,"1-{2-[(E)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one"
+D0142,1-{4-phenyl-2-[(E)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one
+D0143,"1-{6-nitro-4-phenyl-2-[(E)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one"
+D0144,1-{6-nitro-4-phenyl-2-[(E)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one
+D0145,1010cys
+D0146,11(R)-hydroxy-12(20)-en-knightal
+D0147,11(R)-hydroxy-12(20)-en-knightol acetate
+D0148,12-hydroxy decyl beta-maltose
+D0149,12-methyltetradecanoic acid
+D0150,"13-(2-chloro-6-methoxyquinolin-3-yl)-3,3-dimethyl-1H,2H,3H,4H,4aH,6H,11H,13H,13aH-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0151,"13-(2-chloro-6-methylquinolin-3-yl)-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0152,"13-(2-chloro-7-methoxyquinolin-3-yl)-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0153,"13-(2-chloro-7-methylquinolin-3-yl)-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0154,"13-(2-chloro-8a-methyl-4a,8a-dihydroquinolin-3-yl)-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0155,"13-(2-chloroquinolin-3-yl)-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0156,"13-{7-methoxy-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0157,"13-{8-methoxy-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-3,3-dimethyl-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0158,13-methyltetradecanoic acid
+D0159,"14,15,29,30-Tetrahydro-5H,20H-dibenzo[h,s]bis([1,2,3]triazolo)[5,1-c:5_,1_-n][1,4,7,12,15,18]hexaazacyclodocosine-6,12,13,21,27,28(7H,22H)-hexaone"
+D0160,14-alpha-lipoyl andrographolide
+D0161,"14-dehydroxy-11,12-didehydroandrographolide- 3,19-bis(succinic acid) potasium sodium salt"
+D0162,14-Glycinyl andrographolide hydrochloride
+D0163,16P
+D0164,16P-AC
+D0165,17-Deacetyl norgestimate
+D0166,1-mesityl-3(4-nitrophenyl)urea
+D0167,1-methanesulfonyl-4-methylbenzene
+D0168,1-methyl-4-({[(4-methylphenyl)methyl]disulfanyl}methyl)benzene
+D0169,2- geranyloxy-1-(2-methylbutanoyl)phloroglucinol
+D0170,"2-((3,4-dichlorophenyl)sulfonyl)-4-(1H-tetrazol-1-yl)pyrimidine"
+D0171,2-(2-(2-Azidoacetamido)-5-bromophenyl)-2-oxo-N-(prop-2-yn-1-yl)acetamide
+D0172,2-(2-(2-Azidoacetamido)-5-fluorophenyl)-2-oxo-N-( prop-2-yn-1-yl)acetamide
+D0173,2-(2-(2-Azidoacetamido)-5-methylphenyl)-2-oxo-N-(prop-2-yn-1-yl)acetamide
+D0174,2-(2-(2-Azidoacetamido)-5-nitrophenyl)-2-oxo-N-(prop-2-yn-1-yl)acetamide
+D0175,2-(2-(2-Azidoacetamido)phenyl)-2-oxo-N-(prop-2-yn-1-yl)acetamide
+D0176,2-(2-(2-Chloroacetamido)-5-fluorophenyl)-2-oxo-N-( prop-2-yn-1-yl)acetamide
+D0177,2-(2-(2-Chloroacetamido)-5-methylphenyl)-2-oxo-N-( prop-2-yn- 1-yl)acetamide
+D0178,2-(2-(2-Chloroacetamido)-5-nitrophenyl)-2-oxo-N-( prop-2-yn-1-yl)acetamide
+D0179,2-(2-(2-Chloroacetamido)phenyl )-2-oxo-N-( prop-2-yn-1-yl )acetamide
+D0180,"2-(2,4-difluorophenyl)-1,3-bis(1H-1,2,4-triazol-1-yl)propan-2-yl (2E)-3-phenylprop-2-enoate"
+D0181,"2-(2-chloro-5-fluorophenyl)-5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole"
+D0182,2-(2-Thienylsulfonyl)ethanethioamide
+D0183,"2-(4-(Trifluoromethyl)phenyl)-N-((2R,3R,4S,5S,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)acetamide"
+D0184,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-(2,4-dichlorophenyl)-1,3,4-oxadiazole"
+D0185,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-(4-methoxyphenyl)-1,3,4-oxadiazole"
+D0186,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2yl)-5-(4-nitrophenyl)-1,3,4-oxadiazole"
+D0187,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-(ethylthio)-1,3,4-oxadiazole"
+D0188,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-(methylthio)-1,3,4-oxadiazole"
+D0189,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-(phenylthio)-1,3,4-oxadiazole"
+D0190,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-(pyridin-4-yl)-1,3,4-oxadiazole"
+D0191,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-phenyl-1,3,4-oxadiazole"
+D0192,"2-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-5-styryl-1,3,4-oxadiazole"
+D0193,"2-(4-Bromophenyl)-N-((2R,3R,4S,5S,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)acetamide"
+D0194,"2-(4-Chlorophenyl)-5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole"
+D0195,"2-(4-Chlorophenyl)-N-((2R,3R,4S,5S,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)acetamide"
+D0196,"2-(4-Fluorophenyl)-N-((2R,3R,4S,5S,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)acetamide"
+D0197,"2-(4-Methoxyphenyl)-N-((2R,3R,4S,5S,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)acetamide"
+D0198,"2-(4-methoxyphenyl)-N-(3-{[2-(4-methoxyphenyl)ethyl]imino}-1,4-dihydro-2-quinox alinylidene)ethanamine"
+D0199,"2-(5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole-2-yl)phenol"
+D0200,2-(5-Bromo-2-(2-chloroacetamido)phenyl )-2-oxo-N-( prop-2-yn-1-yl)acetamide
+D0201,2-(5-Chloro-2-(2-chloroacetamido)phenyl )-2-oxo-N-( prop-2-yn-1-yl)acetamide
+D0202,2(5H)-furanone
+D0203,2-(Aminomethyl)-L-phenylalanine
+D0204,"2-(hexylsulfonyl)-4-(1H-1,2,3-triazol-1-yl)pyrimidine"
+D0205,2-(Trifluoromethyl)-D-phenylalanine
+D0206,"2,2 -Dipyridyl"
+D0207,"2,3,4,5,6-Pentafluoro-L-phenylalanine"
+D0208,"2,3-Dehydrosilybin"
+D0209,"2,3-dihydroxybenzoic acid"
+D0210,"2,4,5-Trifluorophenylalanine"
+D0211,"2,4-Dichlorophenylalanine"
+D0212,"2,4-Difluorophenylalanine"
+D0213,"2,4-Dimethylphenylalanine"
+D0214,"2,4-Dinitro-D-phenylalanine"
+D0215,"2,5-bis(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole"
+D0216,2-amino-3-(2-nitrophenyl)propanoic acid
+D0217,2-amino-3-(3-chlorophenyl)propanoic acid
+D0218,2-amino-3-(3-nitrophenyl)propanoic acid
+D0219,2-amino-3-(4-methylbenzenesulfinyl)propanoic acid
+D0220,2-amino-3-(prop-2-ene-1-sulfinyl)propanoic acid
+D0221,2-amino-3-(propane-1-sulfinyl)propanoic acid
+D0222,2-amino-4-chlorobenzoic acid
+D0223,2-amino-5-methoxy-5-oxopentanoic acid
+D0224,2-amino-6-chlorobenzoic acid
+D0225,2-amino-6-fluorobenzoic acid
+D0226,2-amino-imidazole/ triazole conjugate
+D0227,"2-Benzyl-5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole"
+D0228,"2-bromo-4-methyl-6-(3,4,5-tribromo-1H-pyrrole-2-carbonyl)phenol"
+D0229,2-bromodecanoic acid
+D0230,2-bromohexanoic acid
+D0231,2-bromooctanoic acid
+D0232,2C-4
+D0233,2-Carbamoylphenylalanine
+D0234,2-Chloro-DL-Phenylalanine
+D0235,2-Cyano-D-phenylalanine
+D0236,2-Fluoro-L-phenylalanine
+D0237,2-geranyloxy-1-(2-methylpropanoyl)phloroglucinol
+D0238,"2-geranyloxy-4,6-dihydroxybenzophenone"
+D0239,2-Hexylmaleic anhydride
+D0240,2-Hydroxychalcone
+D0241,2-Methoxy-4-propylphenol
+D0242,2-methoxy-cinnamaldehyde
+D0243,2-Methoxy-D-Phenylalanine
+D0244,2-Methoxyhydroquinone
+D0245,2-Nitro-cinnamaldehyde
+D0246,2-oxindole
+D0247,2-phenylethane-1-SO-thioperoxol
+D0248,3-(1-Naphthyl)-D-Alanine
+D0249,3-(2-Furyl)-D-alanine
+D0250,"3-(2-Furylmethyl)-2-{[(5-hydroxy-1H-pyrazol-3-yl)methyl]sulfanyl}-3,5,6,7-tetrahydro-4H-cyclopenta[4,5]thieno[2,3-d]pyrimidin-4-one"
+D0251,3-(2-Naphthyl)alanine
+D0252,3-(2-Naphthyl)-D-alanine
+D0253,3-(2-Pyridinyl)alanine
+D0254,3-(2-Thienyl)alanine
+D0255,3-(2-Thienyl)-D-alanine
+D0256,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one
+D0257,3-(3-Pyridinyl)alanine
+D0258,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one
+D0259,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one
+D0260,3-(4-Pyridinyl)alanine
+D0261,3-(Aminomethyl)-D-phenylalanine
+D0262,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one
+D0263,3-(Trifluoromethyl)phenylalanine
+D0264,"3,3-dimethyl-13-{[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-2H,4H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0265,"3,3-dimethyl-13-{7-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0266,"3,3-dimethyl-13-{8-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0267,"3,3-dimethyl-13-{9-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione"
+D0268,"3,3-Diphenyl-D-alanine"
+D0269,"3,4-Dichloro-5-[(1,3-dichloropropan-2-yloxy)]-2(5H)-furanone"
+D0270,"3,4-Dichloro-5-[(4-methylphenylsulfonyl)]-2(5H)-furanone"
+D0271,"3,4-Dichloro-cinnamaldehyde"
+D0272,"3,4-Dichlorophenylalanine"
+D0273,"3,4-Dimethoxychalcone"
+D0274,"3,5-dibromotyrosined"
+D0275,"3,5-Difluoro-dl-phenylalanine"
+D0276,"3,5-Diiodotyrosine"
+D0277,"3,5-Dimethyl benzyl dodecyl beta-maltoside"
+D0278,"3,5-dimethylaniline"
+D0279,3-[(prop-2-ene-1-sulfinyl)sulfanyl]prop-1-ene
+D0280,"3-{2-[(1S,2R,4aR,8aR)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-5-methylidene-N-phenyl-2,5-dihydrofuran-2-amine"
+D0281,"3-{2-[(1S,2R,4aR,8aR)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-N-(2-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine"
+D0282,"3-{2-[(1S,2R,4aR,8aR)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-N-(3-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine"
+D0283,"3-Amino-4-(2,4-difluorophenyl)-2-butanone"
+D0284,3beta-Hydroxyolean-12-en-28-al 3-p-coumarate
+D0285,3-bromo-5-methoxy-4-[(4-methylphenylsulfanyl)]-2(5H)-furanone
+D0286,3-Bromophenylalanine
+D0287,3-Carbamoylphenylalanine
+D0288,3-Chloro-5-[(2-chloroethoxy)]-4-[(4-methylphenylsulfanyl)]-2(5H)-furanone
+D0289,3-chloro-5-hydroxy-4-[(4-methylphenylsulfanyl)]-2(5H)-furanone
+D0290,3-chloro-5-hydroxy-4-[(4-methylphenylsulfonyl)]-2(5H)-furanone
+D0291,3-Chlorotyrosine
+D0292,3-fluoroaniline
+D0293,3-Fluoro-DL-phenylalanine
+D0294,3-geranyl-1-(2-methylbutanoyl)phloroglucinol
+D0295,3-geranyl-1-(2-methylpropanoyl)phloroglucinol
+D0296,3-hexyl-4-bromo-5-methylene-2(5H)-furanone
+D0297,3-hexyl-5-bromomethylene-2(5H)-furanone
+D0298,3-hydroxychalcone
+D0299,3-Hydroxyphenylalanine
+D0300,3-Hydroxytyrosine
+D0301,3-indolylacetonitrile
+D0302,3-Iodotyrosine
+D0303,3-Methoxychalcone
+D0304,3-Methoxy-D-Phenylalanine
+D0305,3-Methyl-D-phenylalanine
+D0306,3-Nitro-D-tyrosine
+D0307,3-Nitrophenylalanine
+D0308,3-oxo-C6-HSL
+D0309,3-oxo-C8-HSL
+D0310,3-tetra- decanoyltetronic
+D0311,3-tetradecanoylthiotetronic
+D0312,"4 alpha, 5 alpha-epoxy-10 alpha, 14H-1-epi-inuviscolide"
+D0313,"4-(2-(5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazol-2-yl)vinyl)-2-methoxyphenol"
+D0314,4-(2-methybutyryl)-4H-tomentosin
+D0315,"4-(5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole-2-yl)aniline"
+D0316,4-(Aminomethyl)-D-phenylalanine
+D0317,4-(Trifluoromethyl)-D-phenylalanine
+D0318,"4,5-dihydroxy-2,3-pentanedione"
+D0319,4-Acetamido-D-phenylalanine
+D0320,4-Amino-D-phenylalanine
+D0321,4-Benzoylphenylalanine
+D0322,4-Benzyl-sulfonyl-5-hydroxy-3-chloro-2(5H)-furanone
+D0323,4-bromo-5-(bromomethylene)-3-(1-( 2-propynyloxy)butyl)-2(5H)-furanone
+D0324,4-bromo-5-(bromomethylene)-3-(1-(2-(2-(2-azidoethoxy)ethoxy)ethoxy)butyl)-2(5H)-furanone
+D0325,4-bromo-5-(bromomethylene)-3-(1-acetoxybutyl)-2(5H)-furanone
+D0326,4-bromo-5-(bromomethylene)-3-(1-bromobutyl)-2(5H)-furanone
+D0327,4-bromo-5-(bromomethylene)-3-butyl-2(5H)- furanone
+D0328,4-bromo-5-(dibromomethylene)-3-(1-acetoxyoethyl)-2(5H)-furanone
+D0329,4-bromo-5-(dibromomethylene)-3-(1-bromoethyl)-2(5H)-furanone
+D0330,4-bromo-5-(dibromomethylene)-3-ethyl-2(5H)-furanone
+D0331,4-bromoaniline
+D0332,4-Bromo-D-phenylalanine
+D0333,4-Br-PHL
+D0334,4-Chloro-2-fluoro-DL-phenylalanine
+D0335,4-chloro-7-(trifluoromethyl)quinoline
+D0336,4-chloroaniline
+D0337,4-Chlorochalcone
+D0338,4-chloroquinoline
+D0339,4-Cyanophenylalanine
+D0340,4-dimethyl-amino-cinnamaldehyde
+D0341,4-Ethylcatechol
+D0342,4-Ethylguaiacol
+D0343,"4-Fluoro-(S)-4,5-Dihydroxypentane-2,3-dione"
+D0344,4-Fluoro-2-methyl-D-phenylalanine
+D0345,4-Fluoro-D-phenylalanine
+D0346,4-fluoroindole
+D0347,4H-tomentosin
+D0348,4-Hydroxy benzoate
+D0349,4-hydroxy coumarin
+D0350,"4-Hydroxy-2,5-dimethyl-3(2H)-furanone"
+D0351,4-Hydroxychalcone
+D0352,4-Iodo-d-phenylalanine
+D0353,4-methanesulfonylaniline
+D0354,4-Methoxycarbonylphenylboronic acid
+D0355,4-Methoxychalcone
+D0356,4-methoxy-cinnamaldehyde
+D0357,4-Methyl benzyl dodecyl beta-maltoside
+D0358,4-Methylphenylalanine
+D0359,4-nitro-cinnamaldehyde
+D0360,4-Nitro-D-phenylalanine
+D0361,4-nitropyridine N -oxide
+D0362,"4-Phenyl-N-((2R,3R,4S,5S,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)butanamide"
+D0363,4-tertiary butyl benzyl decyl beta-maltoside
+D0364,4-tertiary butyl benzyl dodecyl beta-maltoside
+D0365,5 alpha-Epoxyalantolactone
+D0366,5- hydroxyethyl-3-tetradecanoyltetramic acid
+D0367,"5-(4,5-dibromo-1-methyl-1H-pyrrol-2-yl)-1,3,4-oxadiazole-2-thiol"
+D0368,5-(dibromomethylene)-3-(1-acetoxyethyl)-2(5H)-furanone
+D0369,5-(dibromomethylene)-3-(1-bromobutyl)-2(5H)-furanone
+D0370,5-(dibromomethylene)-3-(1-bromoethyl)-2(5H)-furanone
+D0371,5-(dibromomethylene)-3-butyl-2(5H)-furanone
+D0372,5-(dibromomethylene)-3-ethyl-2(5H)-furanone
+D0373,5-(dibromomethylene)-3-hexyl-2(5H)-furanone
+D0374,"5,7,8,4-Tetramethoxyflavone"
+D0375,"5,8,11,14-Eicosatetraynoic acid"
+D0376,5-Bicyclic brominated furanones
+D0377,"5-Bromo-1-(2-chloroacetyl)indoline-2,3-dione"
+D0378,5-Bromoindole
+D0379,5-bromomethylene-2 (5H)-furanone
+D0380,"5-Chloro-1-(2-chloroacetyl)indoline-2,3-dione"
+D0381,5-Chloroindole
+D0382,"5-decyl-1,3-thiazolidine-2,4-dione"
+D0383,5-Fluorocytosine
+D0384,5-fluoroindole
+D0385,5-fluorooxiindole
+D0386,5-Fluorouracil
+D0387,5-Hydroxy-4-[(4-methylphenyl)sulfonyl]-3-chloro-2(5H)-furanone
+D0388,"5-octyl-1,3-thiazolidine-2,4-dione"
+D0389,"6-(4-chlorophenyl)-1,3-dimethyl-5-[3-(4-methylphenyl)-1-phenyl-1H-pyrazol-4-yl]-1H,2H,3H,4H,5H,6H-pyrimido[4,5-d][1,3]diazine-2,4-dione"
+D0390,6-Amino Penicillinic acid
+D0391,6-Aminoflavone
+D0392,6-Bicyclic brominated furanones
+D0393,6-Chloroindole
+D0394,6-Chlorooxindole
+D0395,6-fluoroindole
+D0396,6-Gingerol
+D0397,6-hydroxyflavone
+D0398,6-MO-LF11-215
+D0399,6-MO-LF11-227
+D0400,6-MO-LF11-322
+D0401,7-Bicyclic brominated furanones
+D0402,7-bromoindole
+D0403,7-chloroindole
+D0404,7-chloroquinolin-4-ol
+D0405,7-fluoroindole
+D0406,"7-fluoroindoline-2,3-dione"
+D0407,7-formylindole
+D0408,7-hydroxyindole
+D0409,7-methoxyindole
+D0410,7-methylindole
+D0411,7-nitroindole
+D0412,7P-AC
+D0413,8-fluoroquinoline
+D0414,"9-hydroxy-2-propyl-4H-pyrido[1,2-a]pyrimidin-4-one"
+D0415,A-3
+D0416,AAP2
+D0417,Abacavir
+D0418,Aceroside VIII
+D0419,Acetohydroxamic Acid
+D0420,Acetycholine
+D0421,Aciclovir
+D0422,Adamantane dodecyl beta-maltoside
+D0423,Adefovir Dipivoxil
+D0424,AFP1
+D0425,Ajoene
+D0426,Albendazole
+D0427,Alexidine dihydrochloride
+D0428,Allicin
+D0429,Aloe Vera Gel
+D0430,Aloe-emodin
+D0431,alpha-costic acid
+D0432,alpha-Defensin-3
+D0433,alpha-Humulene
+D0434,alpha-Longipinene
+D0435,alpha-mangostin
+D0436,alpha-Pinene
+D0437,alpha-tocopherol
+D0438,Amantadine
+D0439,Amikacin
+D0440,Amikacin disulfate salt
+D0441,Aminocyclopropane
+D0442,Aminosalicylic Acid
+D0443,Amlodipine
+D0444,Amoxicillin
+D0445,Amphotericin B
+D0446,Ampicillin
+D0447,Amprenavir
+D0448,Anidulafungin
+D0449,Aniline
+D0450,Anthraflavic acid
+D0451,Anthranilate
+D0452,Apigenin
+D0453,Apramycin
+D0454,Arbekacin
+D0455,Asperdiol
+D0456,Asperdiol acetate
+D0457,Aspirin
+D0458,Atazanavir
+D0459,Atovaquone
+D0460,Auranofin
+D0461,Autoinducer-2
+D0462,Avermectin B1a
+D0463,Avibactam
+D0464,Azidocillin
+D0465,Azithromycin
+D0466,Azlocillin
+D0467,Aztreonam
+D0468,Bac8C
+D0469,Bacalin hydrate
+D0470,Bacampicillin
+D0471,Bacitracin
+D0472,Bactenecin
+D0473,Baicalein
+D0474,Baicalin
+D0475,Bedaquiline
+D0476,Benzalacetone
+D0477,Benzathine benzylpenicillin
+D0478,Benzbromarone
+D0479,"Benzenesul-fonamide,4-amino-N-methyl-N-[3-(3,4,7,8-tetrahydro-2,4-dioxo-2H-thiopyrano[4,3-d]pyrimidin-1(5H)-yl)propyl"
+D0480,Benzethonium chloride
+D0481,Benzocaine
+D0482,Benzophenonyl decyl beta-maltoside
+D0483,Benzoylperoxide
+D0484,Benzyl decyl beta-maltoside
+D0485,Benzylpenicillin
+D0486,Bergamottin
+D0487,Besifloxacin
+D0488,beta-6-20-G3K6
+D0489,beta-Caryophyllene
+D0490,beta-Defensin-1
+D0491,beta-Defensin-3
+D0492,beta-Pinene
+D0493,beta-sitosterol glucoside
+D0494,Betulin
+D0495,Betulinic acid
+D0496,Bevirimat
+D0497,Bifonazole
+D0498,Biphenyl
+D0499,Bis[(4-methylphenyl)methyl] disulfide
+D0500,BisEDT-RIP
+D0501,Bismuth oxide nanoparticle
+D0502,"Bis-O-acetyl-4,5-dihydroxy-2,3-pentanedione"
+D0503,BMAP-18
+D0504,BMAP-27
+D0505,BMAP-28
+D0506,Brecanavir
+D0507,Bromohexylmaleic anhydride
+D0508,Bromophenyl AHL
+D0509,BS-34
+D0510,"Butane-1,4-diamine"
+D0511,Butanol
+D0512,Butein
+D0513,Butenafine hydrochloride
+D0514,Butoconazole
+D0515,Butoconazole nitrate
+D0516,Butyl gallate
+D0517,C12HSL
+D0518,C16-33
+D0519,C16G2
+D0520,C4-HSL
+D0521,C6-HSL
+D0522,C8-HSL
+D0523,Cadmium Ion
+D0524,Caffeic Acid
+D0525,Caffeine
+D0526,Calanolide A
+D0527,Calcium chloride
+D0528,CAMA
+D0529,Camphene
+D0530,Capreomycin
+D0531,Carabrol
+D0532,Carabrone
+D0533,Carbonyl cyanide m-chlorophenylhydrazone
+D0534,Carboxymethyl chitosan
+D0535,Carminic acid
+D0536,Carnitine hydrochloride
+D0537,Carolacton
+D0538,Carvacrol
+D0539,Caspofungin
+D0540,cat-AGE-RK1
+D0541,cat-AGE-RK2
+D0542,Catechin
+D0543,Catechin gallate
+D0544,Cathelicidin
+D0545,Cecropin (1-7)-melittin A (2-9) amide
+D0546,Cecropin B
+D0547,Cefacetrile
+D0548,Cefaclor
+D0549,Cefadroxil
+D0550,Cefalonium
+D0551,Cefalotin
+D0552,Cefamandole
+D0553,Cefapirin
+D0554,Cefazolin
+D0555,Cefditoren
+D0556,Cefepime
+D0557,Cefixime
+D0558,Cefmenoxime
+D0559,Cefmetazole
+D0560,Cefonicid
+D0561,Cefoperazone
+D0562,Ceforanide
+D0563,Cefotaxime
+D0564,Cefotetan
+D0565,Cefotiam
+D0566,Cefoxitin
+D0567,Cefpiramide
+D0568,Cefpodoxime
+D0569,Cefprozil
+D0570,Ceftazidime
+D0571,Ceftazidime hydrate
+D0572,Ceftizoxime
+D0573,Ceftobiprole
+D0574,Ceftriaxone
+D0575,Cefuroxime
+D0576,Cephalexin
+D0577,Cephaloglycin
+D0578,Cerulenin
+D0579,CGP-37157
+D0580,Ch Dhvar5 ads
+D0581,Ch_GG_Nt-Dhvar5
+D0582,Chelerythrine
+D0583,Chitosan
+D0584,Chloramphenicol
+D0585,Chlorhexidine
+D0586,Chlorhexidine acetate
+D0587,Chloroxine
+D0588,Chlorpromazine
+D0589,Chromate
+D0590,Chrysin
+D0591,Chrysophanol
+D0592,Chrysophsin-1
+D0593,Ciclopirox ethanolamine
+D0594,Cidofovir
+D0595,Cinnamaldehyde
+D0596,Cinnamic acid
+D0597,Cinnamon oil
+D0598,Cinoxacin
+D0599,Ciprofloxacin
+D0600,Ciprofloxacin lactate
+D0601,cis-2-dodecenoic acid
+D0602,cis-4-Hydroxy-L-proline
+D0603,cis-Stillbene
+D0604,Citral
+D0605,Citropin 1.1
+D0606,Clarithromycin
+D0607,Clary sage
+D0608,Clary sage oil
+D0609,Clavulanate
+D0610,Clindamycin
+D0611,Clioquinol
+D0612,Clofazimine
+D0613,Clomocycline
+D0614,Clotrimazole
+D0615,Clove oil
+D0616,Cloxacillin
+D0617,Clozapine
+D0618,Cobalt Ion
+D0619,Coladonin
+D0620,Colistin
+D0621,Colistin sodium methanesulfonate
+D0622,Colostrum Hexasaccharide
+D0623,Competence Stimulating Peptide
+D0624,Copper sulfate
+D0625,Coprinuslactone
+D0626,Coumarin
+D0627,Coumarin-3-carboxylic acid
+D0628,cov-GK7-NH2
+D0629,cov-GL13K
+D0630,CRAMP
+D0631,Crocin
+D0632,CSP
+D0633,CSP-C16
+D0634,Curcumin
+D0635,CWR11
+D0636,Cyanidin
+D0637,Cyclacillin
+D0638,cyclo(Trp-Ser)
+D0639,Cyclobutanamine
+D0640,cyclophosphamide
+D0641,Cycloserine
+D0642,Cynarin
+D0643,"D, L- K6L9"
+D0644,D/L-Aspartate
+D0645,D-2-aminoadipic acid
+D0646,D-2-Methylphenylalanine
+D0647,Daclatasvir
+D0648,Daidzein
+D0649,D-Alanine
+D0650,Dalbavancin
+D0651,Dalfopristin
+D0652,Danthron
+D0653,Dapsone
+D0654,Daptomycin
+D0655,Darunavir
+D0656,DASamP1
+D0657,D-Asparagine
+D0658,D-Aspartate
+D0659,D-Aspartic acid
+D0660,D-Citrulline
+D0661,D-Cystine
+D0662,DD13
+D0663,Decanediol
+D0664,Decyl beta-maltoside
+D0665,Delavirdine
+D0666,Delphinidin
+D0667,Demeclocycline
+D0668,den-SB056
+D0669,den-SB056-1
+D0670,Dephnetin
+D0671,Desipramine
+D0672,Dezocine
+D0673,dF17-6K
+D0674,dF21-10K
+D0675,D-galactose cluster
+D0676,D-glutamine
+D0677,D-Histidine
+D0678,Diazepam
+D0679,Dibenzyl disulphide
+D0680,Dibenzyl sulphide
+D0681,Dichloromethane
+D0682,Dicinnamyl
+D0683,Diclofenac sodium
+D0684,Dicloxacillin
+D0685,Dicyclohexylamine
+D0686,Didanosine
+D0687,digoxin
+D0688,DiHydroxyBenzoFuran
+D0689,"Dihydroxybenzoic Acid (2,3-DHBA)"
+D0690,"Dihydroxybenzoic Acid (2,4-DHBA)"
+D0691,"Dihydroxybenzoic Acid (3,4-DHBA)"
+D0692,Di-MB-LF11-215
+D0693,Di-MB-LF11-322
+D0694,Dimethyl Sulfoxide
+D0695,Diphenyl diselenide
+D0696,Diphenyl disulphide
+D0697,Diphenyl methane
+D0698,Dirithromycin
+D0699,DispersinB-KSL-W wound gel
+D0700,Diterpene phytol
+D0701,Djenkolic acid
+D0702,DJK5
+D0703,DJK6
+D0704,D-Leucine
+D0705,D-LL-37
+D0706,D-Methionine
+D0707,Dodecyl beta-maltoside
+D0708,Dolutegravir
+D0709,Doripenem
+D0710,Doxycycline
+D0711,D-Phenylalanine
+D0712,D-Proline
+D0713,D-tert-Leucine
+D0714,D-Tryptophan
+D0715,D-Tyrosine
+D0716,Econazole
+D0717,Econazole nitrate
+D0718,Efavirenz
+D0719,Elemental silver
+D0720,Ellagic Acid
+D0721,Elliptophenone A
+D0722,Emodin
+D0723,Emtricitabine
+D0724,Enalapril
+D0725,Enfuvirtide
+D0726,Enoxacin
+D0727,Ephedrine
+D0728,Epicatechin
+D0729,Epicatechin gallate
+D0730,Epicatechin-3-gallate
+D0731,Epigallocatechin
+D0732,Epigallocatechin Gallate
+D0733,epsilon-Polylysine
+D0734,epsilon-viniferin
+D0735,Ertapenem
+D0736,Erythritol
+D0737,Erythromycin
+D0738,Esculentin
+D0739,Esculetin
+D0740,Esculin
+D0741,Esculin hydrate
+D0742,Esomeprazole
+D0743,Ethambutol
+D0744,"Ethane-1,2-diamine"
+D0745,Ethyl acetate
+D0746,Ethyl gallate
+D0747,Ethylene glycol tetraacetic acid
+D0748,Ethylenediametetraacetic acid
+D0749,Eucarobustol E
+D0750,Eugenol
+D0751,Evodiamine
+D0752,"F2,5,12W"
+D0753,Farnesol
+D0754,faropenem medoxomil
+D0755,Fenclonine
+D0756,Ferric chloride
+D0757,Ferrous
+D0758,Ferulic Acid
+D0759,FK506
+D0760,Flavone
+D0761,Flavonoids 3
+D0762,Flavonoids 7
+D0763,Fleroxacin
+D0764,Floxacillin
+D0765,Flucloxacillin
+D0766,Fluconazole
+D0767,Fluperlapine
+D0768,Fluspiriline
+D0769,Fosamprenavir
+D0770,Fosaphenytoin
+D0771,Fosfomycin
+D0772,Framycetin
+D0773,Fraxin
+D0774,FS8
+D0775,Furanone
+D0776,Furanone 56
+D0777,Furanone C-30
+D0778,Furanone F202
+D0779,Furanone-2
+D0780,Furanone-3
+D0781,Furanone-5
+D0782,Furanone-6
+D0783,Furanone-8
+D0784,Furvina
+D0785,Fusidic Acid
+D0786,FV7
+D0787,G H12
+D0788,G10KHc
+D0789,G2
+D0790,Gallic Acid
+D0791,Gallium cation
+D0792,Gallium Nitrate
+D0793,Gallocatechin
+D0794,Gallocatechin gallate
+D0795,Ganciclovir
+D0796,Garlic extract
+D0797,Gatifloxacin
+D0798,Gemifloxacin
+D0799,Genistein
+D0800,Gentamicin
+D0801,Ginger oil
+D0802,GL13K
+D0803,Glipizide
+D0804,Glucose
+D0805,Glycinamide hydrochloride
+D0806,Glycomonoterpenes (G-citral)
+D0807,Glycomonoterpenes (G-citron)
+D0808,Gossypetin hexamethyl ether
+D0809,Grepafloxacin
+D0810,Guaiacol
+D0811,GW 5074
+D0812,GW-9662
+D0813,HA14-1
+D0814,Hamamelitannin
+D0815,HE10
+D0816,HE12
+D0817,HE4
+D0818,Hepcidin 20
+D0819,Heptadecanoic acid
+D0820,Heptamethoxyflavone
+D0821,Hesperetin
+D0822,Hesperidin
+D0823,Hetacillin
+D0824,Hexachlorophene
+D0825,Hexameric peptide
+D0826,Hexyl gallate
+D0827,Hinokitiol
+D0828,Histatin 5
+D0829,hLF1-11
+D0830,Holothuroidin 1
+D0831,Holothuroidin 2
+D0832,Hsn5 12-mer
+D0833,Human beta-defensin 3
+D0834,Hydnocarpin D
+D0835,Hydrogen peroxide
+D0836,Hypericin
+D0837,Hyperoside
+D0838,Ibuprofen
+D0839,Idoxuridine
+D0840,IDR-1018
+D0841,IG-13
+D0842,IG-19
+D0843,IG-25
+D0844,Imazalil
+D0845,IMB-2
+D0846,Imipenem
+D0847,Imperatorin
+D0848,Indinavir
+D0849,Indirubin
+D0850,Indol AHL
+D0851,Indole
+D0852,Indole-3-acetaldehyde
+D0853,Indole-3-acetamide
+D0854,Indole-3-acetic acid
+D0855,Indole-3-carboxyaldehyde
+D0856,Indole-7-carboxylic acid
+D0857,Indolicidin
+D0858,Ionic silver
+D0859,Irinotecan
+D0860,Isatin
+D0861,Isobutanol
+D0862,Isoconazole
+D0863,Isoeugenol
+D0864,Isohydnocarpin
+D0865,Isoliquiritigenin
+D0866,Isoniazid
+D0867,Isopropanol
+D0868,Isoriccardin C
+D0869,Isosilybin A
+D0870,Isosinensetin
+D0871,Isothiocyanate
+D0872,Itraconazole
+D0873,Ivalin
+D0874,Josamycin
+D0875,K4-S4
+D0876,KABT-AMP
+D0877,Kaempherol
+D0878,Kanamycin
+D0879,kappa-Pyrosulfite
+D0880,Kaurenoic acid
+D0881,KD-13
+D0882,Ketoconazole
+D0883,knightine
+D0884,Kojic acid
+D0885,KSL
+D0886,KSL-W
+D0887,KT2
+D0888,L- K6L9
+D0889,L-2-Bromophenylalanine
+D0890,L-4-Carbamoylphenylalanine
+D0891,"L-744,832"
+D0892,Lactoferricin B
+D0893,Lamivudine
+D0894,Lanthanum chloride
+D0895,L-Aspartate
+D0896,Latamoxef
+D0897,L-Canavanine
+D0898,L-carnosine
+D0899,L-cysteic acid
+D0900,Lemon
+D0901,Lemon oil
+D0902,Levofloxacin
+D0903,LF11-215
+D0904,LF11-227
+D0905,LF11-322
+D0906,LF11-324
+D0907,LFampin
+D0908,Lfcin
+D0909,L-fucose cluster
+D0910,Limonene
+D0911,Linalool
+D0912,Linezolid
+D0913,lin-SB056
+D0914,lin-SB056-1
+D0915,Lipoic acid
+D0916,Listerine
+D0917,L-K6
+D0918,LL-13
+D0919,LL13-37
+D0920,LL-19
+D0921,LL-25
+D0922,LL-31
+D0923,LL-37
+D0924,LL7-37
+D0925,Lomefloxacin
+D0926,Lopinavir
+D0927,Lorazepam
+D0928,L-ornithine hydrochloride
+D0929,Losartran
+D0930,L-Phenylalanine
+D0931,L-Phenylalanine-D-Lysine
+D0932,L-Phenylalanine-L-Lysine
+D0933,L-pipecolic acid
+D0934,L-tryptophan
+D0935,L-Tyrosine
+D0936,Luteolin
+D0937,Lymecycline
+D0938,Lys-a1
+D0939,Lysozyme
+D0940,M8-33
+D0941,M8G2
+D0942,Macromomycin B
+D0943,Magainin-I
+D0944,Magainin-II
+D0945,Malabaricone C
+D0946,Mefloquine
+D0947,Melittin
+D0948,Melittin B
+D0949,Menthol
+D0950,Merimepodib
+D0951,Meropenem
+D0952,Meta-bromo-thiolactone
+D0953,meta-toluidine
+D0954,Methacycline
+D0955,methanesulfonylbenzene
+D0956,Methanol
+D0957,Methyl benzethonium chloride
+D0958,Methyl eugenol
+D0959,Methyl gallate
+D0960,Methyl indole-7-carboxylate
+D0961,Methylthiopropylamine
+D0962,Meticillin
+D0963,Metronidazole
+D0964,Mezlocillin
+D0965,Micafungin
+D0966,Miconazole
+D0967,Midazolam
+D0968,Minocycline
+D0969,Mitomycin C
+D0970,Monensin sodium salt
+D0971,Moxifloxacin
+D0972,MUC7 12-mer-D
+D0973,MUC7 12-mer-L
+D0974,MUC7 12-mer-L4
+D0975,MUC7 20-mer
+D0976,Mucobromic acid
+D0977,Mucochloric acid
+D0978,Mustard oil
+D0979,Myricetin
+D0980,Myricitrin
+D0981,Myristic acid
+D0982,Myristoyl-DL-carnitine
+D0983,Myrrh oil
+D0984,Myxinidin
+D0985,Myxinidin1
+D0986,Myxinidin2
+D0987,Myxinidin3
+D0988,N -(3-nitro-4-hydroxy-benzylidene)benzohydrazide
+D0989,N -(4-trifluoromethyl-benzylidene)benzohydrazide
+D0990,N -(5-bromo-2-hydroxy-benzylidene)benzohydrazide
+D0991,N -(pyridin-3-yl-methylene)benzohydrazide
+D0992,N -[(3-chloro-isoquinolin-4-yl)methylene] benzohydrazide
+D0993,"N 3-(2-thienylcarbonyl)-4-bromo-1,5-dimethyl-1H-pyrazole-3-carbohydrazide"
+D0994,"N-((1E)-{4-ethoxy-3-[(8-oxo-1,5,6,8-tetrahydro-2H-1,5-methanopyrido[1,2-a][1,5]diazocin-3(4H)-yl)methyl]phenyl}methylene)-3,4,5-trihydroxybenzohydrazide"
+D0995,"N-((2R,3R,4S,5S,6R)-2,4,5-Trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)butyramide"
+D0996,"N-((2R,3R,4S,5S,6R)-2,4,5-Trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)dodecanamide"
+D0997,"N-((2R,3R,4S,5S,6R)-2,4,5-Trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)hexanamide"
+D0998,"N-((2R,3R,4S,5S,6R)-2,4,5-Trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-3-yl)octanamide"
+D0999,"N-(1,3-benzothiazol-2-yl)butanamide"
+D1000,"N-(1,3-Thiazol-2-yl)butanamide"
+D1001,N-(2-oxothiolan-3-yl)butanamide
+D1002,N-(2-Pyridinyl)butanamide
+D1003,N-(2-Pyrimidinyl)butanamide
+D1004,"N-(4,5-Dihydro-1,3-thiazol-2-yl)butanamide"
+D1005,N-(4-Bromobenzylidene)benzohydrazide
+D1006,N-(4-hydroxy-2-methylphenyl)-3-oxododecanamide
+D1007,N-(4-Hydroxyphenyl)butanamide
+D1008,N-(4-Morpholinyl)butanamide
+D1009,N-(4-Pyridinyl)butanamide
+D1010,"N-(5-Methyl-1,2-oxazol-3-yl)butanamide"
+D1011,"N-(6-tert-butyl-2,3-dihydro- 2-methylpyridazin-4-yl)-5-chlorothiophene-2-carbohydrazide"
+D1012,N-(pyrrolidin-3-yl)dodecanamide
+D1013,N-[(3-chloro-isoquinolin-4-yl)methylene]benzohydrazide
+D1014,N-[5-(6-amino-9H-purin-9-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl]-3-(4-methoxyphenyl)propanamide
+D1015,"N1-(7-chloroquinolin-4-yl)dodecane-1,12-diamine"
+D1016,"N1-(7-chloroquinolin-4-yl)ethane-1,2-diamine"
+D1017,"N1-(7-chloroquinolin-4-yl)octane-1,8-diamine"
+D1018,"N1-[7-(trifluoromethyl)quinolin-4-yl]dodecane-1,12-diamine"
+D1019,"N1-[7-(trifluoromethyl)quinolin-4-yl]ethane-1,2-diamine"
+D1020,"N1-[7-(trifluoromethyl)quinolin-4-yl]octane-1,8-diamine"
+D1021,NA10
+D1022,NA12
+D1023,NA8
+D1024,NA8H
+D1025,Na-Benzoate
+D1026,NA-CATH
+D1027,NA-CATH-ATRA1-ATRA1
+D1028,N-Acetylcysteine
+D1029,NaCl
+D1030,Nafcillin
+D1031,Na-Propionate
+D1032,Na-Pyrosulfite
+D1033,Naringenin
+D1034,Naringin
+D1035,N-Decanoyl cyclopentylamide
+D1036,N-decanoyl-L- homoserine benzyl ester
+D1037,Nelfinavir
+D1038,Neoeriocitrin
+D1039,Neohesperidin
+D1040,Neomycin
+D1041,Nerolidol
+D1042,N-Ethylacetanilide
+D1043,Netilmicin
+D1044,Nevirapine
+D1045,n-Hexane
+D1046,Niacinamide
+D1047,Niclosamide
+D1048,nimesulide
+D1049,Nisin
+D1050,Nitazoxanide
+D1051,nitrazepam
+D1052,Nitrofural
+D1053,Nitrofurantoin
+D1054,n-Methyl-D-valine
+D1055,N-Nonanoyl-cyclopentylamide
+D1056,Nobiletin
+D1057,Nodakenetin
+D1058,Norbgugaine 12
+D1059,Norfloxacin
+D1060,Norgestimate
+D1061,Norpinguisone
+D1062,Norspermidine
+D1063,Novobiocin
+D1064,NRC-16
+D1065,Nystatin
+D1066,"O-(2,6-Dichlorobenzyl)-D-tyrosine"
+D1067,Octadecyl gallate
+D1068,Octameric peptide
+D1069,"octane-1,8-diamine"
+D1070,Octyl gallate
+D1071,Ofloxacin
+D1072,OHC10HL
+D1073,OHC8HL
+D1074,Oleanolic Acid
+D1075,Oleic Acid
+D1076,O-LF11-215
+D1077,O-LF11-227
+D1078,Olive oil
+D1079,Olmesartran
+D1080,O-Methyl-D-tyrosine
+D1081,Orange extract
+D1082,Oregano oil
+D1083,Oseltamivir
+D1084,OSIP108
+D1085,Oxacillin
+D1086,Oxantel
+D1087,Oxiconazole nitrate
+D1088,Oxyresveratrol
+D1089,Oxytetracycline
+D1090,P10
+D1091,P15-CSP
+D1092,P60.4Ac
+D1093,Palivizumab
+D1094,Palmitic acid
+D1095,Palmitoyl-DL-carnitine
+D1096,Pa-MAP
+D1097,Pantaprazole
+D1098,para-anisidine
+D1099,para-Benzoquinone
+D1100,para-ethoxyaniline
+D1101,para-ethylaniline
+D1102,para-toluidine
+D1103,Paromomycin
+D1104,Patulin
+D1105,p-Coumaric acid
+D1106,Pefloxacin
+D1107,Pelargonidin
+D1108,Penciclovir
+D1109,Penicillenol A1
+D1110,Penicillenol A2
+D1111,Penicillenol B1
+D1112,Penicillenol B2
+D1113,Penicillenol C1
+D1114,Penicillenol C2
+D1115,Penicillic acid
+D1116,Penicillin G
+D1117,Pentagalloylglucose
+D1118,Pentamethoxyflavone
+D1119,Pentanol
+D1120,Peppermint oil
+D1121,Peptide 1
+D1122,Peptide 1037
+D1123,PG-1
+D1124,Phenanthrene
+D1125,Phenobarbitone
+D1126,"Phenol,2,4-bis(1,1-dimethylethyl)"
+D1127,Phenoxymethylpenicillin
+D1128,Phenyl-arginine-b-naphthylamide
+D1129,Phenytoin
+D1130,Phloretin
+D1131,Phloridzin
+D1132,Phosphate
+D1133,Phosphorylserine
+D1134,Phylloseptin-1
+D1135,phys-GL13K
+D1136,Picolinic acid
+D1137,Pine needle oil
+D1138,Pinguisenol
+D1139,Piperacillin
+D1140,Piperacillin-Tazobactam
+D1141,Pivampicillin
+D1142,Pivmecillinam
+D1143,Platyphylloside
+D1144,Pleurocidin
+D1145,PLF
+D1146,p-nitrophenyl glycerol
+D1147,Polyethyleneimine
+D1148,Polymyxin B
+D1149,Polysorbate 80
+D1150,Posaconazole
+D1151,Povidone Iodine
+D1152,Praziquantel
+D1153,Pro-Gly
+D1154,Prolificin A
+D1155,prop-2-ene-1-SO-thioperoxol
+D1156,Propanol
+D1157,Propyl gallate
+D1158,Protamine sulphate
+D1159,Protocatechuic acid
+D1160,Pseudomonas Quinolone Signal
+D1161,Psoralen
+D1162,PTP-7
+D1163,Pyrazinamide
+D1164,Pyrimethamine
+D1165,Pyrimidinedione
+D1166,Pyrogallol
+D1167,Pyrvinium pamoate
+D1168,Quercetin
+D1169,Quercetin Dihydrate
+D1170,Quercetin-3-O-glucuronide
+D1171,Quinine
+D1172,Quinizarin
+D1173,Quinolin-8-ol
+D1174,Quinupristin
+D1175,Quinupristin/dalfopristin
+D1176,Raltegravir
+D1177,Raspberry KAS 434
+D1178,Reserpine
+D1179,Resorcinol
+D1180,Resveratrol
+D1181,R-FV-I16
+D1182,Rhein
+D1183,Rhodomyrtone
+D1184,RI-19
+D1185,Ribavirin
+D1186,Rifabutin
+D1187,Rifalazil
+D1188,Rifampicin
+D1189,Rifapentine
+D1190,Rilpivirine
+D1191,Rimantadine
+D1192,Ritonavir
+D1193,RK-19
+D1194,RK-25
+D1195,RK-31
+D1196,RNAIII-inhibiting Peptide
+D1197,Rosmarinic acid
+D1198,Rosoxacin
+D1199,RT2
+D1200,RTA3
+D1201,R-Thanatin
+D1202,Rufloxacin
+D1203,Rutaecarpine
+D1204,Rutin
+D1205,S-(2-Aminoethyl)-L-cysteine hydrochloride
+D1206,S-(2-thiazoyl)-L-cysteine
+D1207,S-(2-thienyl)-L-cysteine
+D1208,S-(4-tolyl)-L-cysteine
+D1209,S6L3-33
+D1210,Sage oil
+D1211,Salicylic Acid
+D1212,Sanguinarine
+D1213,Saquinavir
+D1214,S-carboxylmethyl-L-cysteine
+D1215,Scopoletin
+D1216,Scrambled LL-37
+D1217,Seg6D
+D1218,Seg6L
+D1219,Sennidin A
+D1220,Sertaconazole nitrate
+D1221,S-ethyl-L-cysteine
+D1222,Shikonin
+D1223,Siamycin I
+D1224,Silver dihydrogen citrate
+D1225,Silver Ion
+D1226,Silver nanoparticles
+D1227,Silver nanowires
+D1228,Silver nitrate
+D1229,Silver sulfadiazine
+D1230,Silver sulphate
+D1231,Silybin
+D1232,Simeprevir
+D1233,Sinapic acid
+D1234,Sinefungin
+D1235,Sinensetin
+D1236,Sm6(L1)2C
+D1237,Sm6(L2)B33
+D1238,Sm6(L3)2C
+D1239,SMAP-29
+D1240,S-methyl- L-cysteine
+D1241,Sodium ascorbate
+D1242,Sodium Chloride
+D1243,Sodium sulfate
+D1244,Sorbitol
+D1245,sorivudine
+D1246,S-OSIP108
+D1247,SP1
+D1248,Spermine
+D1249,S-phenyl-L-cysteine
+D1250,S-phenyl-L-cysteine sulfoxide
+D1251,S-propyl-L-cysteine
+D1252,SQ109
+D1253,Ssp (A4K-A11K)
+D1254,Stavudine
+D1255,Stearic acid
+D1256,Stilbene
+D1257,Streptomycin
+D1258,Streptorubin B
+D1259,Subtilosin
+D1260,Sucrose
+D1261,Sulbactam
+D1262,Sulconazole nitrate
+D1263,Sulfacetamide
+D1264,Sulfacytine
+D1265,Sulfadiazine
+D1266,Sulfadoxine
+D1267,Sulfalene
+D1268,Sulfamerazine
+D1269,Sulfamethazine
+D1270,Sulfamethizole
+D1271,Sulfamethoxazole
+D1272,Sulfamoxole
+D1273,Sulfanilamide
+D1274,Sulfaphenazole
+D1275,Sulfathiazole
+D1276,Sulfisoxazole
+D1277,Syringic acid
+D1278,Tachyplesin III
+D1279,Tangeretin
+D1280,Tangerine oil
+D1281,Tannic acid
+D1282,Taurine
+D1283,Tazobactam
+D1284,Tea tree oil
+D1285,Teichoplanin
+D1286,Telaprevir
+D1287,Telekin
+D1288,Telithromycin
+D1289,Tellurite
+D1290,Tenofovir
+D1291,Terconazole
+D1292,Terpinene-4-ol
+D1293,Tert-butanol
+D1294,Tet-20
+D1295,Tet-213
+D1296,Tet-26
+D1297,Tetracycline
+D1298,Tetrameric peptide
+D1299,Tetrazol-1-yl
+D1300,Thiazolidinedione-8
+D1301,Thimerosal
+D1302,Thiophenone TF101
+D1303,Thonzonium bromide
+D1304,Thymol
+D1305,Ticarcillin
+D1306,Tigecycline
+D1307,Tiliroside
+D1308,Timolol
+D1309,Tioconazole
+D1310,Tipranavir
+D1311,Titanium dioxide
+D1312,TMB-8
+D1313,TMC-151s C
+D1314,Tobramycin
+D1315,Tobramycin-bismuth-ethanedithiol
+D1316,Tomentosin
+D1317,Toremifene
+D1318,trans-2-dodecenoic acid
+D1319,trans-2-Nonenal
+D1320,trans-2-Pentenal
+D1321,trans-Resveratrol
+D1322,trans-Stillbene
+D1323,Tricaine
+D1324,Triclosan
+D1325,"Triethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(triethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide"
+D1326,"Triethyl[3-({33-[2-(triethylazaniumyl)ethoxy]-10,15,20,25,27,29,31,34-octakis[3-(triethylazaniumyl)propoxy]hexacyclo[21.2.2.2.2.2.2]pentatriaconta-1(25),3,5,8,10,13,15,18,20,23,26,28,30,32,34-pentadecaen-4-yl}oxy)propyl]azanium decabromide"
+D1327,Trimethoprim-sulfamethoxazole
+D1328,Trimethoxyflavone
+D1329,Trimethyl(3-{4-[3-(trimethylazaniumyl)propoxy]phenoxy}propyl)azanium dibromide
+D1330,Trimethyl(3-{4-[3-(trimethylphosphaniumyl)propoxy]phenoxy}propyl)phosphanium dibromide
+D1331,"Trimethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(trimethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide"
+D1332,"Trimethyl[3-({33-[2-(trimethylazaniumyl)ethoxy]-10,15,20,25,27,29,31,34-octakis[3-(trimethylazaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3,5,8,10,13,15,18,20,23,26,28,30,32,34-pentadecaen-4-yl}oxy)propyl]azanium decabromide"
+D1333,Trovafloxacin
+D1334,Tyrosol
+D1335,Tyrphostin 9
+D1336,Tyrphostin AG1478
+D1337,TZD-C8
+D1338,Umbelliferone
+D1339,Undecanoic acid
+D1340,Undecyl beta-maltoside
+D1341,Uracil
+D1342,Ursolic acid
+D1343,Usnic acid
+D1344,Vancomycin
+D1345,Vanillic acid
+D1346,Vanillin
+D1347,Vanillylacetone
+D1348,Verapamil
+D1349,Vidarabine
+D1350,Viomycin
+D1351,Virginiamycin M1
+D1352,Virstatin
+D1353,Vitamin C
+D1354,Vitamin E
+D1355,Vitexin
+D1356,Voriconazole
+D1357,VS2
+D1358,VSL2
+D1359,W-7 Hydrochloride
+D1360,Wheat bran
+D1361,YC-1 compound
+D1362,Yohimbine hydrochloride
+D1363,Zalcitabine
+D1364,Zanamivir
+D1365,Zeaxanthin
+D1366,Zidovudine
+D1367,Zinc
+D1368,Zinc Dichloride
+D1369,Zinc Nitrate
+D1370,Zinc oxide
+D1371,Zinc sulfate
+D1372,ZnO nanoparticles
+D1373,Zotepine

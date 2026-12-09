@@ -1,0 +1,74 @@
+{
+  "implementation\\src\\__init__.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\__init__.py",
+    "sha256": "19ff93bfcd0b3d3cd86988402eaa29416371d8cb5acf5edef36acb7b24055b39"
+  },
+  "implementation\\src\\data\\dataset.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\data\\dataset.py",
+    "sha256": "557ff840ac1e268453ffe3c4f1bfebf22bd12933a6c81dd0ceac24556bfae688"
+  },
+  "implementation\\src\\data\\similarity.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\data\\similarity.py",
+    "sha256": "325d4b37a23b5e107e3d13a64d053799025f5f2e661c8519033b9105978d7a2d"
+  },
+  "implementation\\src\\data\\__init__.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\data\\__init__.py",
+    "sha256": "33cf9ce1a81253ebdca6f009dfc89f3e7432727eed48c18ab616091a663b7131"
+  },
+  "implementation\\src\\eval\\metrics.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\eval\\metrics.py",
+    "sha256": "585b7b89f1d0d46132bdd5730d48097cdaefa5751a58bd69c7a235407155cb0f"
+  },
+  "implementation\\src\\eval\\__init__.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\eval\\__init__.py",
+    "sha256": "569f99277de84864036de34fee3a8ee9a21fec25fc392d45bbc395ebf335a4e4"
+  },
+  "implementation\\src\\train\\lbemda.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\train\\lbemda.py",
+    "sha256": "913dd8183913e48510c73af077241446de9a6626238e7f3028c0d833e9cafb56"
+  },
+  "implementation\\src\\train\\negative_sampling.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\train\\negative_sampling.py",
+    "sha256": "12342b543b54d10bc9d932eb1f7acf406b99e4945ca62ff3ac9383c2f8abc180"
+  },
+  "implementation\\src\\train\\__init__.py": {
+    "original_relative_path": "LBEMDA_GitHub\\src\\train\\__init__.py",
+    "sha256": "970a480905d630273dbb4b7e2db108c99ff6ca23eef7010f4e118fe1e2b45ef2"
+  },
+  "data\\mdad\\microbes.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\mdad\\processed\\microbes.csv",
+    "sha256": "7c04a98bc01f6004d6602b34bda4d29b0d513b3ac954756e87cf4fc9388160d4"
+  },
+  "data\\mdad\\drugs.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\mdad\\processed\\drugs.csv",
+    "sha256": "302adfaacb4d383a52dcb366151c71bbea6510f7c6ddb2573d32e35c74b5a3eb"
+  },
+  "data\\mdad\\associations.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\mdad\\processed\\associations.csv",
+    "sha256": "306eec5bd05a84cdb699d5fa65abba5e98e60a6bdd4b002649476fb69a98e84a"
+  },
+  "data\\drugvirus\\microbes.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\drugvirus\\processed\\microbes.csv",
+    "sha256": "e5e035eb22b6287d358bc3322938597fffaf61d274a161361aebb5ee21851aff"
+  },
+  "data\\drugvirus\\drugs.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\drugvirus\\processed\\drugs.csv",
+    "sha256": "8160f26fd3ce9ce4b1852edfd30f3883744dacbeb33d0bef7411778636b3d133"
+  },
+  "data\\drugvirus\\associations.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\drugvirus\\processed\\associations.csv",
+    "sha256": "b754579cffdf2cc0f3f4f0d5b247379b5feb87fe9936aa29acfacd1781070a27"
+  },
+  "data\\abiofilm\\microbes.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\abiofilm\\processed\\microbes.csv",
+    "sha256": "4a84fc2a855c0fa8cb859a6fc579e1abb85057d49431ed63568ea4218faf9038"
+  },
+  "data\\abiofilm\\drugs.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\abiofilm\\processed\\drugs.csv",
+    "sha256": "a6fea3ed183060a5c4a5de230aae56f48db3e02797cdaa8ccc3d6c8373ea3d90"
+  },
+  "data\\abiofilm\\associations.csv": {
+    "original_relative_path": "LBEMDA_GitHub\\data\\abiofilm\\processed\\associations.csv",
+    "sha256": "8c96824e7003c9c410a1711040441de2f2782a7ae1f7f9cf10c2c725dc4780d9"
+  }
+}

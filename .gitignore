@@ -28,3 +28,7 @@ dist/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Corrected evaluation outputs
+strict_revision/artifacts/
+__pycache__/

@@ -1,0 +1,176 @@
+drug_id,drug_name
+D0001,4-HPR (Fenretinide)
+D0002,5-Bromovinyldeoxyuridine
+D0003,Abacavir
+D0004,ABT-263
+D0005,Acetylsalicylic acid
+D0006,Aciclovir
+D0007,Adefovir Dipivoxil
+D0008,Alisporivir
+D0009,Alpha-lipoic acid
+D0010,Amantadine
+D0011,Amiodarone
+D0012,Amodiaquine
+D0013,Amprenavir
+D0014,Anisomycin
+D0015,Apoptozole
+D0016,Aprotinin
+D0017,Arbidol (Umifenovir)
+D0018,Artesunate
+D0019,Asunaprevir
+D0020,Atazanavir
+D0021,Atovaquone
+D0022,Azacitidine
+D0023,Azaribine
+D0024,Azithromycin
+D0025,BCX4430 (Galidesivir)
+D0026,Benztropine
+D0027,Bepridil
+D0028,Berberine
+D0029,Bevirimat
+D0030,Bithionol
+D0031,Bortezomib
+D0032,Brecanavir
+D0033,Brequinar
+D0034,Brincidofovir
+D0035,Caffeine
+D0036,Calanolide A
+D0037,Camostat
+D0038,Camptothecin
+D0039,Cepharanthine
+D0040,Chloroquine
+D0041,Chlorpromazine
+D0042,Cidofovir
+D0043,Clevudine
+D0044,Clomipramine
+D0045,Cyclosporine
+D0046,CYT107
+D0047,Daclatasvir
+D0048,Dalbavancin
+D0049,Darunavir
+D0050,Dasatinib
+D0051,Delavirdine
+D0052,Dibucaine
+D0053,Didanosine
+D0054,Diphyllin
+D0055,Dolutegravir
+D0056,Doxycycline
+D0057,Efavirenz
+D0058,Eflornithine
+D0059,EIPA (amiloride)
+D0060,Emetine
+D0061,Emodin
+D0062,Emtricitabine
+D0063,Enfuvirtide
+D0064,Entecavir
+D0065,Erlotinib
+D0066,Ezetimibe
+D0067,Famciclovir
+D0068,Favipiravir
+D0069,Filociclovir
+D0070,Flavopiridol
+D0071,Fluoxetine
+D0072,Fluvastatin
+D0073,Formoterol
+D0074,Fosamprenavir
+D0075,Foscarnet
+D0076,Ganciclovir
+D0077,Gefitinib
+D0078,Gemcitabine
+D0079,Genistin
+D0080,Glycyrrhizin
+D0081,Hexachlorophene
+D0082,Homoharringtonine
+D0083,Hydroxychloroquine
+D0084,Idoxuridine
+D0085,Imatinib
+D0086,Indinavir
+D0087,Indomethacin
+D0088,Inosine pranobex
+D0089,Irbesartan
+D0090,Isolanid (lanatoside C)
+D0091,Itraconazole
+D0092,Ivermectin
+D0093,Kasugamycin
+D0094,Labyrinthopeptin A1
+D0095,Labyrinthopeptin A2
+D0096,Lamivudine
+D0097,Leflunomide
+D0098,Letermovir
+D0099,Lobucavir
+D0100,Lopinavir
+D0101,Lovastatin
+D0102,Luteolin
+D0103,Manidipine
+D0104,Maraviroc
+D0105,Mefloquine
+D0106,Memantine
+D0107,Metformin
+D0108,Minocycline
+D0109,Mitoxantrone
+D0110,Monensin
+D0111,Mycophenolic acid
+D0112,Nafamostat
+D0113,Nelfinavir
+D0114,Nevirapine
+D0115,Niclosamide
+D0116,Nitazoxanide
+D0117,N-MCT
+D0118,Novobiocin
+D0119,Obatoclax
+D0120,Oritavancin
+D0121,Oseltamivir
+D0122,Palivizumab
+D0123,Penciclovir
+D0124,Pentosan polysulfate
+D0125,Phosphonoacetic Acid
+D0126,Pirlindole
+D0127,Pleconaril
+D0128,Posaconazole
+D0129,Promethazine
+D0130,Quinacrine
+D0131,Quinine
+D0132,Raloxifene
+D0133,Raltegravir
+D0134,Rapamycin (Sirolimus)
+D0135,Regorafenib
+D0136,Remdesivir
+D0137,Ribavirin
+D0138,Rilpivirine
+D0139,Rimantadine
+D0140,Ritonavir
+D0141,Roscovitine (Seliciclib)
+D0142,Salinomycin
+D0143,Saquinavir
+D0144,Saracatinib
+D0145,Silvestrol
+D0146,Simeprevir
+D0147,Simvastatin
+D0148,Sofosbuvir
+D0149,Sorafenib
+D0150,Stavudine
+D0151,Sunitinib
+D0152,Suramin
+D0153,Tamoxifen
+D0154,Teicoplanin
+D0155,Telaprevir
+D0156,Telavancin
+D0157,Telbivudine
+D0158,Tenofovir
+D0159,Tenofovir disoproxil
+D0160,Teriflunomide
+D0161,Thymalfasin
+D0162,Tilorone (Amixin)
+D0163,Tipranavir
+D0164,Topotecan
+D0165,Toremifene
+D0166,Trametinib
+D0167,Trifluridine
+D0168,Uracil
+D0169,Valacyclovir
+D0170,Valganciclovir
+D0171,Verapamil
+D0172,Vidarabine
+D0173,Zalcitabine
+D0174,Zanamivir
+D0175,Zidovudine
