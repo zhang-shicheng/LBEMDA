@@ -32,3 +32,11 @@ desktop.ini
 # Corrected evaluation outputs
 strict_revision/artifacts/
 __pycache__/
+
+# Outputs written by supplementary replay scripts
+supplementary/*/runs/
+supplementary/Followup/*.csv
+supplementary/Exclusion/*.csv
+supplementary/Followup/summary.json
+supplementary/Exclusion/summary.json
+supplementary_runs/

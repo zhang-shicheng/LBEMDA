@@ -50,3 +50,7 @@ The default gated offset-0 training is the complete reference. Repeat the last p
 `strict_revision/verification.json` records thirty input preparations/checks, one-fold training/replay for each dataset and an independent-directory MDAD test on the same machine. This is not external-machine replication or fresh training of all thirty complete models. `source_provenance.json` records source hashes. Metrics use ROC AUC and trapezoidal PR AUC with grouped thresholds; average precision is not substituted.
 
 The benchmarks use random-pair evaluation among known entity catalogues. They do not establish temporal, entity-disjoint, prospective or taxonomically standardized validation. Gate differences are small and initialization-dependent. Complete historical hyperparameter-search provenance is unavailable. See `strict_revision/README.txt` for details and the accompanying manuscript/supplement for separate analyses.
+
+## Supplementary analyses
+
+[Reproduce Tables S26–S32](supplementary/README.md). This includes label exclusions, MDAD entity holdouts and learning-rate checks, the archived taxonomy audit, and matched DrugVirus and aBiofilm ablations. These separate diagnostics do not change the principal random-pair protocol. The training drivers run against the strict package. Some historical comparisons require the accompanying numerical supplement.

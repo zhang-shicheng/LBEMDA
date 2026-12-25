@@ -12,3 +12,6 @@ data/**/raw/*.txt -diff
 
 # Preserve verified archive bytes, including original source hashes.
 strict_revision/** -text
+
+# Preserve the archived training-driver digests across checkouts.
+supplementary/** -text

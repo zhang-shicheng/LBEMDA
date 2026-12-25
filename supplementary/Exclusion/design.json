@@ -1,0 +1,40 @@
+{
+  "filters": {
+    "drugvirus_additional": [
+      17,
+      27,
+      33,
+      34,
+      35,
+      45,
+      47,
+      49,
+      50,
+      77,
+      78,
+      90
+    ],
+    "abiofilm_additional": [
+      49,
+      84,
+      127,
+      128
+    ],
+    "abiofilm_union": [
+      0,
+      6,
+      18,
+      38,
+      49,
+      84,
+      92,
+      112,
+      113,
+      118,
+      127,
+      128
+    ]
+  },
+  "indices": "Zero-based positions in the original microbe files. The additional arms remove both labels of each S30 pair outside S26. The union arm retains the S26 exclusions as well.",
+  "rule": "Restrict the published fitting positives and validation and test pairs to surviving IDs. Rebuild all association-derived features and resample fitting negatives. Use the same archived config and the same test pairs for comparisons. Report all ten fold values and mean with sample SD. Compare union to the archived S26 refit on the common subset as an additional control."
+}

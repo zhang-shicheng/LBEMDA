@@ -1,0 +1,9 @@
+{
+ "design":"Follow-up evaluation, 2026-12-24. No revision of the principal configuration. No comparison-driven tuning.",
+ "exclusions":{"mdad":"Union of 11 S24 and 8 shared-reference labels. Retain 156 rows.","abiofilm":"Eight S24 flags. Retain 132 rows."},
+ "exclusion_folds":"Restrict the published positive fit, validation and test partitions. Drop rows entirely. Rebuild all features and weights. Resample an equal number of fitting negatives using the published sampler. Pair the same surviving test cases with previously saved predictions.",
+ "cold_folds":"MDAD only. On each axis separately, permute all original entity indices using NumPy default_rng(42) and partition into 10 groups. Group f test, cyclic next group validation, all others available for fitting. Use the original balanced candidate universe and do not rebalance held groups. Exclude both held groups from fitting negatives. Keep the fixed entity vocabulary and name indicator. Report all 10 folds. No temporal claims.",
+ "diagnostic":"Separate sensitivity of validation loss to learning rate on the original MDAD random-pair splits. Three settings 0.0004, 0.0008, 0.0016, all else fixed. No test prediction, no change to selected model. All settings and folds reported.",
+ "seed":"42 + 1-based fold for initialization and training sampling",
+ "summary":"Unweighted mean and sample SD of fold AUROC and trapezoidal AUPR. Report pooled counts. Paired deltas only if test sets match."
+}
